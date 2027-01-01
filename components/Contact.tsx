@@ -85,7 +85,7 @@ export function Contact() {
                 </div>
 
                 <p className="mt-6 text-lg leading-relaxed text-[var(--fg-muted)]">
-                  Looking for a {siteConfig.jobTitle} with {siteConfig.yearsExperience}+ years of
+                  Looking for a {siteConfig.jobTitle} with ~{siteConfig.yearsExperience} years of
                   experience in React.js, Next.js, Node.js, and NestJS? Send a quick inquiry or
                   reach out directly.
                 </p>

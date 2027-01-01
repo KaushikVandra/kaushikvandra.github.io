@@ -3,7 +3,7 @@ export const siteConfig = {
   title: "Kaushik Vandra — Full-Stack / MERN Developer",
   titleTemplate: "%s | Kaushik Vandra",
   description:
-    "Full-Stack / MERN Developer with 3+ years of experience designing and scaling web applications, enterprise SaaS platforms, and high-throughput RESTful architectures. React.js, Next.js, Node.js, NestJS, TypeScript — open to remote roles worldwide.",
+    "Full-Stack / MERN Developer with nearly 4 years of continuous experience building and shipping end-to-end web applications, multi-tenant SaaS platforms, and real-time integrations using TypeScript, React.js, Next.js, Node.js, and NestJS — open to remote roles worldwide.",
   url: "https://kaushikvandra.github.io",
   ogImage: "/og-image.svg",
   locale: "en_IN",
@@ -13,7 +13,7 @@ export const siteConfig = {
     country: "India",
   },
   jobTitle: "Full-Stack / MERN Developer",
-  yearsExperience: 3,
+  yearsExperience: 4,
   phone: "+91 9537366874",
   email: "vandrakaushik2002@gmail.com",
   social: {
@@ -41,11 +41,15 @@ export const siteConfig = {
     "Docker Compose",
     "GCP (Compute Engine)",
     "Nginx",
+    "Caddy",
+    "WebSockets",
     "REST APIs",
     "CI/CD Pipelines",
     "Multi-Tenant Architecture",
     "Finite State Machines",
     "RBAC",
+    "Jira",
+    "LLM API Integration (Gemini)",
   ],
   education: {
     degree: "Bachelor of Engineering — Computer Engineering",

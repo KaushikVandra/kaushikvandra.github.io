@@ -20,6 +20,61 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "secureeye-attendance-platform",
+    title: "SecureEye — Biometric Attendance Platform",
+    tagline:
+      "Self-hosted real-time biometric attendance system with multi-protocol device integration & automated cloud backups",
+    role: "Full-Stack Architect & Developer",
+    duration: "Production System",
+    outcome: "WebSocket / TCP / ADMS Protocols · Double-Shift Pairing Engine · Automated R2 Backups",
+    liveUrl: "https://punchdesk.kenashatech.com",
+    description:
+      "A self-hosted full-stack biometric attendance platform engineered in a pnpm + Turborepo monorepo with Next.js 15, React 19, Express.js, TypeScript, Prisma ORM, and PostgreSQL — supporting live two-way WebSocket (F500/M50 XML & JSON), TCP fallback, and ADMS/iClock hardware protocols.",
+    problem:
+      "Off-the-shelf attendance software for biometric hardware like the Secureye S-AIF600 is typically closed-source, Windows-only, and brittle when handling real-world punch anomalies such as accidental double-taps, missed punches, split/double shifts, and holidays. Teams needed a modern, self-hosted web platform capable of communicating directly with hardware terminals over multiple protocols while remaining reliable on low-memory cloud instances.",
+    approach:
+      "Architected a modular pnpm + Turborepo monorepo separating a layered Express/TypeScript backend (`apps/api`) from a Next.js 15 App Router dashboard (`apps/web`). Implemented a multi-protocol ingestion engine supporting live two-way WebSocket RPC commands (F500/M50 XML & JSON), a raw TCP socket listener fallback (port 5005), and HTTP ADMS/iClock endpoints — complete with raw device payload logging, incremental cursor-based log syncing, composite-key deduplication in PostgreSQL, and soft deletes via Prisma ORM. Engineered a deterministic double-shift attendance pairing engine with configurable debounce windows, grace periods, timezone-independent UTC storage with IST display, holiday/weekend calendars, overtime tracking, and manual punch adjustments — verified by automated unit tests (`tsx --test`) for parsers, pairing logic, and report builders. Built a responsive light/dark dashboard featuring a 5-second auto-refreshing Live Monitor, interactive shift timelines, weekly/monthly matrix and summary reports with CSV/PDF export, remote employee push/delete/sync over WebSocket, and one-time admin setup auth. Containerized the stack with Docker Compose and Caddy (HTTPS), automated CI/CD via GitHub Actions + GHCR prebuilt images to keep memory footprint low on 1 GB VPS hosts, and scheduled daily offsite PostgreSQL backups to Cloudflare R2.",
+    stack: [
+      "Next.js 15",
+      "React 19",
+      "TypeScript",
+      "Express.js",
+      "WebSocket (ws)",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Turborepo",
+      "Docker",
+      "Caddy",
+      "GitHub Actions",
+      "Tailwind CSS",
+      "Zod",
+    ],
+    result:
+      "Delivered a production-ready, hardware-integrated attendance platform supporting three device communication protocols, real-time two-way terminal control, and accurate double-shift reporting with zero manual spreadsheet reconciliation. Prebuilt GHCR Docker deployments and automated Cloudflare R2 backups enabled reliable, low-cost hosting on a 1 GB RAM VPS.",
+    lessons:
+      "Building directly against physical biometric hardware requires defensive protocol design: logging raw payloads before parsing, enforcing database-level unique constraints for idempotent ingestion, and isolating pure parsing and pairing logic makes debugging edge cases and writing deterministic unit tests straightforward.",
+    keywords: [
+      "Next.js 15",
+      "React 19",
+      "TypeScript",
+      "Express.js",
+      "WebSocket",
+      "TCP",
+      "ADMS",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Turborepo",
+      "Docker",
+      "Caddy",
+      "Cloudflare R2",
+      "GitHub Actions",
+      "Biometric Attendance",
+    ],
+    datePublished: "2026-12-15",
+    featured: true,
+    gradient: "from-violet-500/20 to-fuchsia-500/20",
+  },
+  {
     slug: "stone-management-platform",
     title: "Stone Management Platform",
     tagline: "Enterprise multi-tenant SaaS digitizing construction stone lifecycle & dynamic CFT billing",
@@ -32,7 +87,7 @@ export const projects: Project[] = [
     problem:
       "Construction stone operations historically struggled with manual paperwork, disjointed spreadsheets, and volumetric (cubic feet / CFT) calculation disputes across quarries, processing yards, and installation sites. Lack of tenant isolation and fragmented status tracking caused transit delays, inventory reconciliation failures, and billing disputes.",
     approach:
-      "Architected a multi-tenant enterprise SaaS platform managing the full construction stone lifecycle with 7 discrete RBAC roles. Engineered a robust finite-state machine (FSM) enforcing lifecycle transitions and dynamic on-the-fly cubic feet (CFT) mathematical computation at query time, guaranteeing multi-tenant isolation and zero derived data in PostgreSQL. Built modular, responsive interfaces using React 18, Ant Design 5, Tailwind CSS, and TanStack Query for optimistic cache updates, pagination, and real-time operational status tracking. Configured automated CI/CD pipelines via GitHub Actions (typecheck, linting, Prisma generation, unit tests) and containerized the full stack with Docker Compose & Nginx, deploying to Google Cloud Platform (GCP Compute Engine).",
+      "Architected a multi-tenant enterprise SaaS platform managing the full construction stone lifecycle with 7 discrete RBAC roles. Engineered a robust finite-state machine (FSM) enforcing lifecycle transitions and dynamic on-the-fly cubic feet (CFT) mathematical computation at query time, guaranteeing multi-tenant isolation and zero derived data in PostgreSQL. Built modular, responsive interfaces using React 18, Ant Design 5, Tailwind CSS, and TanStack Query for optimistic cache updates, pagination, and real-time operational status tracking; integrated AI APIs (Gemini) to streamline workflows and automated insights. Configured automated CI/CD pipelines via GitHub Actions (typecheck, linting, Prisma generation, unit tests) and containerized the full stack with Docker Compose & Nginx, deploying to Google Cloud Platform (GCP Compute Engine).",
     stack: [
       "React 18",
       "NestJS",
@@ -42,6 +97,7 @@ export const projects: Project[] = [
       "Docker",
       "GitHub Actions",
       "GCP (Compute Engine)",
+      "Gemini API",
       "Ant Design 5",
       "Tailwind CSS",
       "TanStack Query",

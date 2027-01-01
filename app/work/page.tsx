@@ -9,7 +9,7 @@ import { createMetadata } from "@/lib/seo";
 export const metadata: Metadata = createMetadata({
   title: "Selected Work",
   description:
-    "Full-Stack / MERN Developer portfolio projects — Stone Management Platform, Handwriting Analysis Portal, and Patient Mentoring Platform. React 18, Next.js, NestJS, PostgreSQL, Prisma, MongoDB, GCP.",
+    "Full-Stack / MERN Developer portfolio projects — SecureEye Biometric Attendance Platform, Stone Management Platform, Handwriting Analysis Portal, and Patient Mentoring Platform. React, Next.js, NestJS, Express.js, PostgreSQL, Prisma, MongoDB, Docker, GCP.",
   path: "/work",
 });
 
@@ -26,7 +26,7 @@ export default function WorkPage() {
             Selected Work
           </h1>
           <p className="mt-4 max-w-2xl text-[var(--fg-muted)]">
-            Production applications built over 3+ years of full-stack development —
+            Production applications built over ~4 years of full-stack development —
             from enterprise multi-tenant SaaS platforms to automated graphology portals and serverless healthcare tools.
           </p>
 

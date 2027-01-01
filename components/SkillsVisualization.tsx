@@ -17,9 +17,9 @@ const skillDetails: Record<string, SkillDetail> = {
   "JavaScript (ES6+)": {
     category: "Languages",
     usage:
-      "Core language across 3+ years of full-stack MERN development—powering modular UI components, async API integrations, and Node.js services.",
+      "Core language across nearly 4 years of full-stack MERN development—powering modular UI components, async API integrations, and Node.js services.",
     pattern: "Async/await data flows, ES module splitting, and browser bundle optimization.",
-    projectSlugs: ["stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
     related: ["TypeScript", "React.js", "Node.js"],
   },
   TypeScript: {
@@ -27,7 +27,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Enforced strict end-to-end type safety across React/Next.js frontends, NestJS APIs, and shared NX monorepo validation schemas.",
     pattern: "Shared DTOs and type contracts across client and server boundaries.",
-    projectSlugs: ["stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
     related: ["NestJS", "React.js", "Prisma ORM"],
   },
   HTML5: {
@@ -35,7 +35,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Authored semantic, accessible document structures aligned with product specifications across 5+ client web applications.",
     pattern: "Semantic landmarks, keyboard navigation, and accessible form controls.",
-    projectSlugs: ["stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
     related: ["CSS3 / SCSS", "Tailwind CSS", "React.js"],
   },
   "CSS3 / SCSS": {
@@ -43,7 +43,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Built responsive layouts and custom component styling across multi-device enterprise portals and client-facing applications.",
     pattern: "Responsive grid/flex architecture and custom design tokens.",
-    projectSlugs: ["stone-management-platform", "handwriting-analysis-portal"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform", "handwriting-analysis-portal"],
     related: ["Tailwind CSS", "Ant Design 5", "HTML5"],
   },
   SQL: {
@@ -51,7 +51,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Designed relational schemas and query-time volumetric (CFT) computations in PostgreSQL, guaranteeing zero derived-data drift across tenants.",
     pattern: "Query-time mathematical aggregation and relational indexing.",
-    projectSlugs: ["stone-management-platform", "patient-mentoring-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform", "patient-mentoring-platform"],
     related: ["PostgreSQL", "Prisma ORM", "Multi-Tenant Architecture"],
   },
   "React.js": {
@@ -59,7 +59,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Architected modular React 18 interfaces, reusable UI component libraries (cutting development turnaround by 20%), and multi-role SaaS dashboards.",
     pattern: "Route lazy loading, code-splitting, and optimistic cache updates.",
-    projectSlugs: ["stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
     related: ["Next.js", "TanStack Query", "Zustand"],
   },
   "Next.js": {
@@ -67,7 +67,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Built and performance-tuned production healthcare and web applications with route-level code-splitting and asset optimization (up to 40% faster load times).",
     pattern: "Route-level splitting, static/SSR rendering, and mobile bundle optimization.",
-    projectSlugs: ["patient-mentoring-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "patient-mentoring-platform"],
     related: ["React.js", "TypeScript", "Tailwind CSS"],
   },
   "Node.js": {
@@ -75,7 +75,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Engineered high-throughput RESTful backends, webhook handlers, and automated PDF/Word diagnostic report generation pipelines.",
     pattern: "Modular service layers, webhook verification, and async document workflows.",
-    projectSlugs: ["stone-management-platform", "handwriting-analysis-portal"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform", "handwriting-analysis-portal"],
     related: ["NestJS", "Express.js", "REST APIs"],
   },
   NestJS: {
@@ -91,7 +91,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Built lightweight RESTful APIs and backend services across client projects in Agile/Scrum sprints.",
     pattern: "Middleware-driven auth, validation, and REST endpoint routing.",
-    projectSlugs: ["patient-mentoring-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "patient-mentoring-platform"],
     related: ["Node.js", "MongoDB", "REST APIs"],
   },
   "TanStack Query": {
@@ -115,7 +115,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Delivered consistent, responsive utility-first interfaces across SaaS operational tools and mobile-focused healthcare experiences.",
     pattern: "Composable utility tokens paired with component library primitives.",
-    projectSlugs: ["stone-management-platform", "patient-mentoring-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform", "patient-mentoring-platform"],
     related: ["Ant Design 5", "Next.js", "React.js"],
   },
   "Ant Design 5": {
@@ -131,7 +131,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Primary relational store for multi-tenant SaaS operations and patient mentoring—enforcing tenant isolation and query-time volumetric calculations.",
     pattern: "Strict relational integrity with zero persisted derived state.",
-    projectSlugs: ["stone-management-platform", "patient-mentoring-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform", "patient-mentoring-platform"],
     related: ["Prisma ORM", "SQL", "Multi-Tenant Architecture"],
   },
   MongoDB: {
@@ -147,7 +147,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Type-safe PostgreSQL modeling and automated schema generation integrated directly into GitHub Actions CI verification pipelines.",
     pattern: "Generated TypeScript client + CI-verified migrations and tenant scoping.",
-    projectSlugs: ["stone-management-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform"],
     related: ["PostgreSQL", "NestJS", "GitHub Actions (CI/CD)"],
   },
   Mongoose: {
@@ -163,7 +163,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Automated typecheck, ESLint, Prisma client generation, unit tests, and build verification on every push—maintaining zero critical regressions.",
     pattern: "Automated PR quality gates before containerized deployment.",
-    projectSlugs: ["stone-management-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform"],
     related: ["Docker", "CI/CD Pipelines", "GCP (Compute Engine)"],
   },
   Docker: {
@@ -171,7 +171,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Containerized full-stack React, NestJS, and PostgreSQL workloads for reproducible staging and production deployments.",
     pattern: "Multi-stage container builds paired with Docker Compose & Nginx.",
-    projectSlugs: ["stone-management-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform"],
     related: ["Docker Compose", "Nginx", "GCP (Compute Engine)"],
   },
   "Docker Compose": {
@@ -179,7 +179,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Orchestrated multi-service application, database, and Nginx reverse-proxy containers on cloud VMs.",
     pattern: "Declarative multi-container networking and environment isolation.",
-    projectSlugs: ["stone-management-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform"],
     related: ["Docker", "Nginx", "Linux"],
   },
   "GCP (Compute Engine)": {
@@ -203,7 +203,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Daily feature-branch workflows, clean PR documentation, and release coordination across distributed engineering teams.",
     pattern: "Structured PR reviews integrated with automated GitHub Actions checks.",
-    projectSlugs: ["stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
     related: ["GitHub Actions (CI/CD)", "Agile / Scrum"],
   },
   Linux: {
@@ -211,7 +211,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Managed cloud VM environments, Docker runtime setup, process monitoring, and Nginx server administration.",
     pattern: "Shell-driven server provisioning and container log diagnostics.",
-    projectSlugs: ["stone-management-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform"],
     related: ["Docker", "Nginx", "GCP (Compute Engine)"],
   },
   "CI/CD Pipelines": {
@@ -219,7 +219,7 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Established automated build, lint, typecheck, and test pipelines that accelerated release cycles with zero critical regressions.",
     pattern: "Fast fail checks in GitHub Actions prior to production rollout.",
-    projectSlugs: ["stone-management-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform"],
     related: ["GitHub Actions (CI/CD)", "Docker"],
   },
   "Multi-Tenant Architecture": {
@@ -251,16 +251,56 @@ const skillDetails: Record<string, SkillDetail> = {
     usage:
       "Designed and integrated high-throughput RESTful architectures, paginated endpoints, and verified webhook receivers across 5+ client projects.",
     pattern: "Typed request/response contracts, status semantics, and query caching.",
-    projectSlugs: ["stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
     related: ["NestJS", "TanStack Query", "TypeScript"],
   },
   "Agile / Scrum": {
     category: "Practices & Architecture",
     usage:
-      "Collaborated with UI/UX designers and backend engineers across 3+ years of Agile/Scrum sprints—delivering features predictably across time zones.",
+      "Collaborated with UI/UX designers and backend engineers across nearly 4 years of Agile/Scrum sprints—delivering features predictably across time zones.",
     pattern: "Async-friendly PR docs, sprint planning, and incremental delivery.",
     projectSlugs: ["stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
     related: ["Git", "CI/CD Pipelines"],
+  },
+  Caddy: {
+    category: "DevOps & Cloud",
+    usage:
+      "Configured automatic HTTPS reverse proxying and TLS termination in front of containerized Next.js and Express API services for SecureEye.",
+    pattern: "Declarative Caddyfile routing paired with Docker Compose and Cloudflare DNS.",
+    projectSlugs: ["secureeye-attendance-platform"],
+    related: ["Docker", "Docker Compose", "Nginx"],
+  },
+  WebSockets: {
+    category: "Practices & Architecture",
+    usage:
+      "Built live two-way WebSocket RPC communication (`ws`) between backend services and physical Secureye S-AIF600 biometric terminals using XML and JSON frames.",
+    pattern: "Stateful device registry with request/response correlation and TCP fallback.",
+    projectSlugs: ["secureeye-attendance-platform"],
+    related: ["REST APIs", "Node.js", "Express.js"],
+  },
+  Jira: {
+    category: "Practices & Architecture",
+    usage:
+      "Managed sprint backlogs, technical scoping, issue triage, and release tracking across cross-functional teams of 6–10 engineers and designers.",
+    pattern: "Structured ticket workflows tied to PR reviews and sprint demos.",
+    projectSlugs: ["stone-management-platform", "handwriting-analysis-portal", "patient-mentoring-platform"],
+    related: ["Agile / Scrum", "Git"],
+  },
+  "LLM API Integration (Gemini)": {
+    category: "AI & Workflow",
+    usage:
+      "Integrated Google Gemini APIs into production SaaS workflows to streamline operations and generate automated insights.",
+    pattern: "Prompt-structured backend API integration with typed response handling.",
+    projectSlugs: ["stone-management-platform"],
+    related: ["AI-Assisted Development", "Node.js", "REST APIs"],
+  },
+  "AI-Assisted Development": {
+    category: "AI & Workflow",
+    usage:
+      "Leveraged Cursor, Gemini, and Antigravity daily to accelerate prototyping, refactoring, test authoring, and architecture reviews while keeping code quality strict.",
+    pattern: "Human-reviewed AI workflows paired with TypeScript, linting, and automated tests.",
+    projectSlugs: ["secureeye-attendance-platform", "stone-management-platform"],
+    related: ["LLM API Integration (Gemini)", "TypeScript", "GitHub Actions (CI/CD)"],
   },
 };
 
@@ -295,6 +335,7 @@ const skillGroups = [
       "Docker Compose",
       "GCP (Compute Engine)",
       "Nginx",
+      "Caddy",
       "Git",
       "Linux",
     ],
@@ -302,13 +343,19 @@ const skillGroups = [
   {
     category: "Practices & Architecture",
     skills: [
+      "WebSockets",
       "CI/CD Pipelines",
       "Multi-Tenant Architecture",
       "Finite State Machines",
       "RBAC",
       "REST APIs",
       "Agile / Scrum",
+      "Jira",
     ],
+  },
+  {
+    category: "AI & Workflow",
+    skills: ["LLM API Integration (Gemini)", "AI-Assisted Development"],
   },
 ] as const;
 

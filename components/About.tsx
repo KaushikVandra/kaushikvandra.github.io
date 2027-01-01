@@ -7,7 +7,7 @@ import { Reveal } from "./Reveal";
 const whoamiOutput = [
   { key: "name", value: siteConfig.name },
   { key: "role", value: siteConfig.jobTitle },
-  { key: "experience", value: `${siteConfig.yearsExperience}+ years professional` },
+  { key: "experience", value: `~${siteConfig.yearsExperience} years professional` },
   { key: "location", value: `${siteConfig.location.city}, ${siteConfig.location.country}` },
   { key: "education", value: `${siteConfig.education.degree} (CGPA: ${siteConfig.education.cgpa})` },
   { key: "phone", value: siteConfig.phone },
@@ -35,7 +35,7 @@ export function About() {
               I&apos;m a{" "}
               <strong className="text-[var(--fg)]">{siteConfig.jobTitle}</strong> with{" "}
               <strong className="text-[var(--accent)]">
-                {siteConfig.yearsExperience}+ years of experience
+                ~{siteConfig.yearsExperience} years of experience
               </strong>{" "}
               designing and scaling web applications, enterprise multi-tenant SaaS platforms, and
               high-throughput RESTful architectures using React.js, Next.js, TypeScript, Node.js, and NestJS.

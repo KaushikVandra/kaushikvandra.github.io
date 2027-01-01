@@ -8,7 +8,7 @@ import { fadeUp } from "@/lib/animations";
 
 const introLines = [
   "> initializing portfolio...",
-  "> loading 3 years of production experience",
+  "> loading ~4 years of production experience",
   "> status: ready",
 ];
 
@@ -77,7 +77,7 @@ export function Hero() {
                 custom={0}
                 className="mb-4 font-mono text-sm tracking-widest text-[var(--accent)] uppercase"
               >
-                {"// "}{siteConfig.jobTitle} · {siteConfig.yearsExperience}+ years experience · {siteConfig.location.city}
+                {"// "}{siteConfig.jobTitle} · ~{siteConfig.yearsExperience} years experience · {siteConfig.location.city}
               </motion.p>
 
               <motion.h1
@@ -96,7 +96,7 @@ export function Hero() {
                 Designing and scaling high-performance web applications, enterprise SaaS platforms,
                 and robust RESTful architectures using React.js, Next.js, Node.js, and NestJS.{" "}
                 <span className="text-[var(--fg)]">
-                  {siteConfig.yearsExperience}+ years of production experience.
+                  ~{siteConfig.yearsExperience} years of production experience.
                 </span>
               </motion.p>
 

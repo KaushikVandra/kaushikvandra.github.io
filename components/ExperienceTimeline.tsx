@@ -21,7 +21,7 @@ export function ExperienceTimeline() {
             02 — Experience
           </p>
           <h2 className="mt-4 font-display text-3xl font-bold sm:text-4xl lg:text-5xl">
-            3 years of shipping production code
+            ~4 years of shipping production code
           </h2>
           <p className="mt-4 max-w-2xl text-[var(--fg-muted)]">
             From MVPs to enterprise platforms — a growth arc from junior developer to
